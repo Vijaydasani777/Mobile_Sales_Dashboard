@@ -98,4 +98,4 @@ The objective of this project is to analyze mobile sales data and create an inte
 Data Analyst | Power BI | Excel | SQL | Python
 
 - GitHub: [Vijay Dasani](https://github.com/Vijaydasani7777)
-- LinkedIn: Add your LinkedIn profile link
+- LinkedIn: [Vijay Dasani](https://www.linkedin.com/in/vijay-dasani-72b99a314)
